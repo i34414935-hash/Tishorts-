@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TiShorts</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header class="top-bar">
+
+<div class="logo">
+    <img src="images/logo.png" alt="TiShorts Logo">
+</div>
+
+    <div class="menu">
+<a href="index.html">
+    <i class="fa-solid fa-house active"></i>
+</a>
+
+<a href="search.html">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+<a href="upload.html">
+    <i class="fa-solid fa-circle-plus"></i>
+</a>
+
+<a href="notifications.html">
+    <i class="fa-solid fa-bell"></i>
+</a>
+
+<a href="profile.html">
+    <i class="fa-solid fa-user"></i>
+</a>
+
+
+
+
+
+    </div>
+
+</header>
+
+<main class="feed">
+
+<section class="video-card">
+    <video id="video1" autoplay controls playsinline loop>
+        <source src="videos/video1.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <div class="video-info">
+        <h3>@User1</h3>
+        <p>My first video 🔥</p>
+    </div>
+</section>
+
+<section class="video-card">
+    <video id="video2" autoplay controls playsinline loop>
+        <source src="videos/video2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    
+    <div class="video-info">
+        <h3>@NewUser</h3>
+        <p>My second video 🔥</p>
+    </div>
+</section>
+
+
+        <div class="video-info">
+
+            <h3>@TiShorts</h3>
+
+            
+
+        </div>
+
+        <div class="actions">
+
+            <button>
+                <i class="fa-solid fa-heart"></i>
+                <span>0</span>
+            </button>
+
+            <button>
+                <i class="fa-solid fa-comment"></i>
+                <span>0</span>
+            </button>
+
+            <button>
+                <i class="fa-solid fa-share"></i>
+                <span>Share</span>
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<nav class="bottom-nav">
+
+    <a class="active">
+        <i class="fa-solid fa-house"></i>
+        <span>Home</span>
+    </a>
+
+    <a>
+        <i class="fa-solid fa-compass"></i>
+        <span>Discover</span>
+    </a>
+
+    <a>
+        <i class="fa-solid fa-circle-plus"></i>
+        <span>Upload</span>
+    </a>
+
+    <a>
+        <i class="fa-solid fa-user"></i>
+        <span>Profile</span>
+    </a>
+
+</nav>
+
+<button onclick="openFullscreen()">Open App</button>
+
+<script>
+    function openFullscreen() {
+        const el = document.documentElement;
+        
+        if (el.requestFullscreen) {
+            el.requestFullscreen();
+        } else if (el.webkitRequestFullscreen) {
+            el.webkitRequestFullscreen(); // Safari
+        }
