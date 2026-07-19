@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload - TiShorts</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:420px;
+    background:#111;
+    padding:25px;
+    border-radius:20px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input, textarea{
+    width:100%;
+    margin:12px 0;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#222;
+    color:#fff;
+}
+
+textarea{
+    resize:none;
+    height:100px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#00e5ff;
+    color:#000;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#status{
+    margin-top:15px;
+    text-align:center;
+    color:#00e5ff;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Upload Video</h1>
+
+<input type="file" id="videoFile" accept="video/*">
+
+<input type="text" id="title" placeholder="Video title">
+
+<textarea id="description" placeholder="Description"></textarea>
+
+<button id="uploadBtn">Upload</button>
+
+<p id="status"></p>
+
+</div>
+
+<script>
+const uploadBtn = document.getElementById("uploadBtn");
+
+uploadBtn.addEventListener("click", () => {
+
+    const file = document.getElementById("videoFile").files[0];
+    const title = document.getElementById("title").value;
+    const description = document.getElementById("description").value;
+
+    if (!file) {
+        alert("Please choose a video.");
+        return;
+    }
+
+    document.getElementById("status").textContent =
+        "Upload functionality will be connected in the next step.";
+
+    console.log(file, title, description);
+});
+</script>
+
+</body>
+</html>

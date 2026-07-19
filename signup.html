@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TiShorts Sign Up</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+}
+
+.box{
+width:90%;
+max-width:380px;
+background:#111;
+padding:30px;
+border-radius:20px;
+}
+
+.logo{
+text-align:center;
+font-size:34px;
+font-weight:bold;
+margin-bottom:25px;
+}
+
+.logo span{
+color:#00e5ff;
+}
+
+input{
+width:100%;
+padding:15px;
+margin:10px 0;
+background:#222;
+border:none;
+border-radius:12px;
+color:white;
+}
+
+button{
+width:100%;
+padding:15px;
+margin-top:10px;
+background:#00e5ff;
+border:none;
+border-radius:12px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+}
+
+a{
+color:#00e5ff;
+text-decoration:none;
+}
+</style>
+
+</head>
+
+<body>
+<form onsubmit="signupUser(event)">
+
+<div class="logo">
+Ti<span>Shorts</span>
+</div>
+
+<input type="text" placeholder="Username">
+
+<input type="email" placeholder="Email">
+
+<input type="password" placeholder="Password">
+
+<button onclick="signup()">
+Create Account
+</button>
+
+<p style="text-align:center;margin-top:20px;">
+Already have an account?
+
+<a href="login.html">
+Login
+</a>
+
+</p>
+
+</div>
+
+<script>
+function signup(){
+
+alert("Firebase Sign Up will be added in Part 5.");
+
+window.location.href="login.html";
+
+}
+</script>
+<script>
+  function signupUser(event) {
+    event.preventDefault();
+    
+    // Signup code goes here
+    
+    window.location.href = "profile.html";
+  }
+</script>
+</body>
+</html>
